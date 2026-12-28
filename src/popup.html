@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Account Swapper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand" aria-hidden="true"><img src="logo.png" alt=""></div>
+      <div class="heading"><h1>Accounts</h1><p>Claude workspace</p></div>
+      <button id="add" class="icon-button add" title="Add account" aria-label="Add account"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    </header>
+    <div id="progress" hidden></div>
+    <div id="pending" class="pending" role="status" hidden><span class="pending-spinner" aria-hidden="true"></span> Waiting for Claude sign-in…</div>
+    <section id="accounts" aria-label="Saved accounts"></section>
+    <section id="editor" hidden>
+      <div id="preview" class="preview"></div>
+      <form id="form">
+        <label for="name">Display name</label>
+        <input id="name" maxlength="80" required autocomplete="off">
+        <label class="check" id="continueLabel"><input id="continue" type="checkbox"> Continue to another sign-in</label>
+        <div class="actions"><button class="primary" type="submit">Save account</button><button id="cancel" type="button" class="quiet">Cancel</button></div>
+      </form>
+    </section>
+    <div id="status" role="status" aria-live="polite" hidden></div>
+    <section id="setup" class="setup" hidden>
+      <div class="setup-heading"><span class="setup-icon" aria-hidden="true">◇</span><strong>Add an account</strong></div>
+      <p id="setupDescription">Save the current Claude session, or set up a separate sign-in window.</p>
+      <button id="saveCurrent" class="primary">Save current session</button>
+      <button id="settings" class="quiet">Set up separate sign-in <span aria-hidden="true">↗</span></button>
+      <p class="setup-note">Separate sign-in requires “Allow in Incognito” in Chrome’s extension settings.</p>
+    </section>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

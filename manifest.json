@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Account Swapper",
+  "version": "0.1.0",
+  "description": "Switch between locally saved Claude sessions.",
+  "icons": { "128": "src/logo.png" },
+  "minimum_chrome_version": "119",
+  "permissions": ["cookies", "storage", "scripting", "notifications", "activeTab", "alarms"],
+  "host_permissions": ["https://claude.ai/*"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "action": { "default_popup": "src/popup.html", "default_title": "Claude Account Swapper" },
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'none'" }
+}
