@@ -2,6 +2,12 @@
 
 A local-first Chrome extension for switching between Claude accounts you own. Save a session once, then select its account from the popup to switch and refresh your Claude tab.
 
+<p align="center">
+  <img src="docs/popup-preview.png" alt="Claude Account Swapper popup showing three fictional accounts and their plan badges" width="760">
+</p>
+
+<p align="center"><sub>Extension preview with fictional account data</sub></p>
+
 > **Unofficial project.** This extension is unaffiliated with Anthropic. Storing and restoring session cookies may violate Claude’s terms or other applicable policies. Review the current terms before using it. Sessions can expire or be revoked at any time.
 
 ## Features
